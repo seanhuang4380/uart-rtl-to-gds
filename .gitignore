@@ -1,0 +1,7 @@
+*.vcd
+*_sim
+sim
+orfs/logs/
+orfs/reports/
+orfs/results/
+processor
